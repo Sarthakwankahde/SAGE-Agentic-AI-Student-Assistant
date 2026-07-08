@@ -1,0 +1,48 @@
+# ============================================================
+#  SAGE - Python Dependencies
+#  Install with:  pip install -r requirements.txt
+#  Loosened pins to avoid pip dependency backtracking.
+# ============================================================
+
+# --- Web Framework ---
+fastapi
+uvicorn[standard]
+python-multipart
+
+# --- Settings & Validation ---
+pydantic
+pydantic-settings
+python-dotenv
+
+# --- LLM (Claude) ---
+anthropic
+
+# --- MCP (Model Context Protocol) ---
+mcp
+
+# --- RAG (Retrieval-Augmented Generation) ---
+llama-index-core
+llama-index-vector-stores-chroma
+llama-index-embeddings-openai
+chromadb
+
+# --- PDF Processing ---
+pymupdf
+
+# --- Database ---
+sqlalchemy
+aiosqlite
+alembic
+
+# --- Authentication ---
+python-jose[cryptography]
+passlib[bcrypt]
+
+# --- Frontend ---
+streamlit
+requests
+
+# --- Testing ---
+pytest
+pytest-asyncio
+httpx
